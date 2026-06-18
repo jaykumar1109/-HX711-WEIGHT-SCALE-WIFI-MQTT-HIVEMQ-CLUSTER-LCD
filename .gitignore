@@ -1,0 +1,19 @@
+# Compile/Build outputs
+build/
+bin/
+out/
+
+# IDE configurations and user-specific files
+.vscode/
+.idea/
+.project
+.settings/
+*.local.txt
+*.suo
+*.user
+*~
+*.swp
+*.tmp
+
+# Secrets (if any)
+secrets.h
